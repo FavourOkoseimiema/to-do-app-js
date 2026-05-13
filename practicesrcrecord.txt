@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary-color:brown;
+    --space:10px;
+}
+body{
+    background-color: cadetblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh
+    /* width:100%; */
+
+}
+.heading{
+    margin: 12px;
+    color: black;
+    font-size: 50;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+.form-container{
+    /* display: grid;
+    grid-template-columns: 10px 1fr;
+    gap:10px; */
+    align-items:center;
+}
+.name{
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+.email{
+    padding: var(--space);
+    color:var(--primary-color)
+}
+.phone_no{
+padding: var(--space);
+color:var(--primary-color)
+}
+.state{
+    padding:var(--space);
+    color:var(--primary-color)
+}
+.msg{
+
+}
+ 
+.btn{
+    font-weight: bold;
+color: black;
+padding: 25px 50px;
+margin: 5px;
+display: flex;
+justify-content: center;
+}
+.btn:hover{
+    color: var(--primary-color);
+    padding: 20px;
+    border-radius: 8px;
+    border: 5px;
+
+}
+
+
